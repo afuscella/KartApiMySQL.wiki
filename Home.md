@@ -34,6 +34,10 @@ GRANT ALL PRIVILEGES ON kart.* TO 'kartapi'@'%';
 USE kart;
 ```
 
+### Entity relational
+
+![Screenshot](https://github.com/afuscella/KartApiMySQL/blob/master/img/entity%20relational%20diagram.png)
+
 ### Tables
 
 * Season
